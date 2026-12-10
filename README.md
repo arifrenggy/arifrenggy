@@ -64,7 +64,7 @@
 ## Aktivitas terbaru
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [SIDEPI v0.1.0](https://github.com/arifrenggy/sidepi-app/releases/tag/v0.1.0) in [arifrenggy/sidepi-app](https://github.com/arifrenggy/sidepi-app)
+1. 🎉 Merged PR [#7](https://github.com/arifrenggy/sistem-lkps/pull/7) in [arifrenggy/sistem-lkps](https://github.com/arifrenggy/sistem-lkps)
 <!--END_SECTION:activity-->
 
 ---
