@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img" aria-label="Bidang keahlian">
+<defs><style>.l{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;font-weight:600;fill:#e6edf3}</style></defs>
+<rect width="820" height="300" rx="18" fill="#0d1117"/>
+<text x="36" y="44" class="l">Web Development</text>
+<rect x="300" y="26" width="430" height="16" rx="8" fill="#21262d"/>
+<rect x="300" y="26" height="16" rx="8" fill="#58a6ff"><animate attributeName="width" values="0;395;395" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="758" cy="34" r="5" fill="#58a6ff"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="36" y="96" class="l">Mobile Development</text>
+<rect x="300" y="78" width="430" height="16" rx="8" fill="#21262d"/>
+<rect x="300" y="78" height="16" rx="8" fill="#3fb950"><animate attributeName="width" values="0;365;365" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="758" cy="86" r="5" fill="#3fb950"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="36" y="148" class="l">Machine Learning</text>
+<rect x="300" y="130" width="430" height="16" rx="8" fill="#21262d"/>
+<rect x="300" y="130" height="16" rx="8" fill="#ffd166"><animate attributeName="width" values="0;335;335" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="758" cy="138" r="5" fill="#ffd166"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="36" y="200" class="l">Database &amp; API</text>
+<rect x="300" y="182" width="430" height="16" rx="8" fill="#21262d"/>
+<rect x="300" y="182" height="16" rx="8" fill="#bc8cff"><animate attributeName="width" values="0;378;378" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="758" cy="190" r="5" fill="#bc8cff"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="36" y="252" class="l">DevOps &amp; Deployment</text>
+<rect x="300" y="234" width="430" height="16" rx="8" fill="#21262d"/>
+<rect x="300" y="234" height="16" rx="8" fill="#ff7b72"><animate attributeName="width" values="0;344;344" keyTimes="0;0.35;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="758" cy="242" r="5" fill="#ff7b72"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/></circle>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" role="img" aria-label="Terminal pengembang">
+<defs><style>
+.t{font-family:'SFMono-Regular',Consolas,Menlo,monospace;font-size:17px}
+.kursor{animation:k 1s steps(1) infinite}@keyframes k{0%,49%{opacity:1}50%,100%{opacity:0}}
+.baris{opacity:0}
+</style></defs>
+<rect width="820" height="230" rx="16" fill="#0d1117"/>
+<rect width="820" height="42" rx="16" fill="#161b22"/><rect y="26" width="820" height="16" fill="#161b22"/>
+<circle cx="28" cy="21" r="7" fill="#ff5f56"/><circle cx="52" cy="21" r="7" fill="#ffbd2e"/><circle cx="76" cy="21" r="7" fill="#27c93f"/>
+<text x="410" y="27" text-anchor="middle" class="t" font-size="13" fill="#7d8590">developer — zsh</text>
+<g class="t">
+<text x="28" y="82" fill="#3fb950">$ <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="28" y="114" fill="#a5d6ff" class="baris">full-stack developer · web · mobile · machine learning
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.18;0.25;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="28" y="150" fill="#3fb950" class="baris">$ <tspan fill="#e6edf3">status</tspan>
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.42;0.5;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="28" y="182" fill="#ffd166" class="baris">belajar terus · rilis terus · bermanfaat terus
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.68;0.76;1" dur="7s" repeatCount="indefinite"/></text>
+<text x="28" y="214" fill="#3fb950">$ <tspan class="kursor" fill="#e6edf3">▋</tspan></text>
+</g></svg>

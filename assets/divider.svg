@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/><stop offset="50%" stop-color="#3fb950"/><stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+</linearGradient></defs>
+<path fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round">
+<animate attributeName="d" values="M0 18 Q150 2 300 18 T600 18 T900 18 T1200 18;M0 18 Q150 34 300 18 T600 18 T900 18 T1200 18;M0 18 Q150 2 300 18 T600 18 T900 18 T1200 18" dur="4s" repeatCount="indefinite"/></path>
+<circle r="5" fill="#7ee787"><animateMotion dur="6s" repeatCount="indefinite" path="M0 18 Q150 2 300 18 T600 18 T900 18 T1200 18"/></circle>
+</svg>
