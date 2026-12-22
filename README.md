@@ -78,7 +78,7 @@ Saya seorang **full-stack developer** yang membangun aplikasi web, aplikasi mobi
 ## ⚡ Aktivitas terbaru
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#5](https://github.com/arifrenggy/RailHost/pull/5#issuecomment-7941496064) in [arifrenggy/RailHost](https://github.com/arifrenggy/RailHost)
+1. 🚀 Published release [Sandalwood Agent 0.1.0](https://github.com/arifrenggy/Sandalwood-Agent/releases/tag/v0.1.0) in [arifrenggy/Sandalwood-Agent](https://github.com/arifrenggy/Sandalwood-Agent)
 <!--END_SECTION:activity-->
 
 <div align="center">
