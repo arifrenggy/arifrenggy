@@ -78,7 +78,7 @@ Saya seorang **full-stack developer** yang membangun aplikasi web, aplikasi mobi
 ## ⚡ Aktivitas terbaru
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/arifrenggy/sistem-lkps/pull/7) in [arifrenggy/sistem-lkps](https://github.com/arifrenggy/sistem-lkps)
+1. 🚀 Published release [RailHost 0.1.1](https://github.com/arifrenggy/RailHost/releases/tag/v0.1.1) in [arifrenggy/RailHost](https://github.com/arifrenggy/RailHost)
 <!--END_SECTION:activity-->
 
 <div align="center">
