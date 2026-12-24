@@ -78,7 +78,7 @@ Saya seorang **full-stack developer** yang membangun aplikasi web, aplikasi mobi
 ## ⚡ Aktivitas terbaru
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Fire Agent 0.4.9](https://github.com/arifrenggy/Fire-Agent/releases/tag/v0.4.9) in [arifrenggy/Fire-Agent](https://github.com/arifrenggy/Fire-Agent)
+1. 🚀 Published release [Fire Agent 0.5.8](https://github.com/arifrenggy/Fire-Agent/releases/tag/v0.5.8) in [arifrenggy/Fire-Agent](https://github.com/arifrenggy/Fire-Agent)
 <!--END_SECTION:activity-->
 
 <div align="center">
