@@ -78,7 +78,7 @@ Saya seorang **full-stack developer** yang membangun aplikasi web, aplikasi mobi
 ## ⚡ Aktivitas terbaru
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.0](https://github.com/arifrenggy/acode-mcp-bridge/releases/tag/v1.0.0) in [arifrenggy/acode-mcp-bridge](https://github.com/arifrenggy/acode-mcp-bridge)
+1. 🚀 Published release [Milestona v0.1.0 — Sprint 0 test build (internal)](https://github.com/arifrenggy/milestona/releases/tag/v0.1.0) in [arifrenggy/milestona](https://github.com/arifrenggy/milestona)
 <!--END_SECTION:activity-->
 
 <div align="center">
